@@ -59,7 +59,7 @@ Create a new Web Service from this repository, set the root directory to `backen
 
 ### Netlify frontend
 
-Create a new site from this GitHub repository. Set the base directory to `frontend`, leave the build command empty, and set the publish directory to `.`. After deployment, open the site and paste the Render API URL into the API URL field. The frontend stores that URL in the current browser's local storage.
+Import the GitHub repository into the Netlify site created for this project. The root `netlify.toml` sets the build base to `frontend` and publishes `.` with no build command. The frontend is preconfigured to use `https://collins-ai-research-assistant-api.onrender.com`; users can override the API URL in the interface.
 
 ## API
 
