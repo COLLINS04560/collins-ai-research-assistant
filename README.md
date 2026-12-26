@@ -15,6 +15,8 @@ A portfolio project demonstrating a research-assistant workflow with a responsiv
 - `frontend/`: static HTML, CSS, and JavaScript. Deploy this folder to Netlify.
 - `backend/`: Python FastAPI API. Deploy this folder to Render.
 
+The repository root `.python-version` pins the Render backend to Python 3.12.11 for reproducible builds.
+
 ## Run locally
 
 ### Backend
